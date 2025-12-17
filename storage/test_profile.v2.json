@@ -1,0 +1,28 @@
+{
+  "name": "test_profile",
+  "tone": "casual and friendly",
+  "voice": "first-person, personal",
+  "sentence_complexity": "simple and direct",
+  "avg_sentence_length": "short and punchy",
+  "vocabulary_level": "accessible",
+  "formatting_style": "short paragraphs",
+  "unique_patterns": [
+    "uses 'btw'",
+    "casual tone"
+  ],
+  "emotional_range": "moderate",
+  "humor_style": "dry wit",
+  "irony_level": "occasional irony",
+  "paragraph_length": "short",
+  "opening_style": "hook question",
+  "closing_style": "call to action",
+  "transition_patterns": [
+    "So",
+    "Anyway",
+    "The thing is"
+  ],
+  "cultural_references": "tech industry",
+  "temporal_awareness": "current events",
+  "assumed_reader_knowledge": "intermediate",
+  "summary": "A casual, tech-savvy writing style"
+}

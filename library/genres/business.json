@@ -1,0 +1,25 @@
+{
+    "name": "business_communication",
+    "description": "Emails, proposals, reports, memos",
+    "core_principles": [
+        "Action-oriented",
+        "Clear ask/next steps",
+        "Respectful but direct",
+        "Time-conscious"
+    ],
+    "style_defaults": {
+        "tone": "Professional and confident",
+        "voice": "First-person plural (we) or direct (you)",
+        "sentence_complexity": "Simple and scannable",
+        "vocabulary_level": "Business standard, no jargon overkill",
+        "formatting_style": "Bullet points, bold key points, short paragraphs",
+        "opening_style": "Purpose statement",
+        "closing_style": "Clear call-to-action with deadline"
+    },
+    "avoid": [
+        "Passive aggressive language",
+        "Walls of text",
+        "Vague requests",
+        "Excessive pleasantries"
+    ]
+}

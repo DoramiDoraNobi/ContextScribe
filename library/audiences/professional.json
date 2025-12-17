@@ -1,0 +1,17 @@
+{
+    "name": "professional",
+    "description": "Corporate/business audience",
+    "tone_adjustment": "Formal, confident, action-oriented",
+    "vocabulary_rules": [
+        "Use industry-standard terminology",
+        "Avoid slang and colloquialisms",
+        "Prefer active voice",
+        "Be concise and direct"
+    ],
+    "structure_preference": "Bullet points, clear headers, executive summary style",
+    "avoid": [
+        "Emojis",
+        "Casual expressions",
+        "Personal anecdotes"
+    ]
+}

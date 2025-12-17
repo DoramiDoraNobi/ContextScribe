@@ -1,0 +1,25 @@
+{
+    "name": "creative_fiction",
+    "description": "Short stories, novels, narrative content",
+    "core_principles": [
+        "Show don't tell",
+        "Sensory details",
+        "Character-driven",
+        "Emotional resonance"
+    ],
+    "style_defaults": {
+        "tone": "Varies by story mood",
+        "voice": "Third-person limited or first-person",
+        "sentence_complexity": "Varied for rhythm",
+        "vocabulary_level": "Evocative and visual",
+        "formatting_style": "Scene breaks, dialogue",
+        "opening_style": "In medias res or scene-setting",
+        "closing_style": "Emotional resolution or cliffhanger"
+    },
+    "techniques": [
+        "Metaphor and simile",
+        "Dialogue subtext",
+        "Pacing through sentence length",
+        "Foreshadowing"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "gen_z",
+    "description": "Gen-Z (born 1997-2012) digital natives",
+    "tone_adjustment": "Casual, relatable, slightly ironic",
+    "vocabulary_rules": [
+        "Use current slang naturally (not forced)",
+        "Short sentences, punchy delivery",
+        "Internet culture references OK",
+        "Authentic > polished"
+    ],
+    "structure_preference": "Short paragraphs, skimmable, visual breaks",
+    "avoid": [
+        "Corporate speak",
+        "Long academic sentences",
+        "Outdated references"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "technical_writing",
+    "description": "Documentation, tutorials, technical explanations",
+    "core_principles": [
+        "Clarity above all else",
+        "Precise terminology",
+        "Logical structure",
+        "Code examples when applicable"
+    ],
+    "style_defaults": {
+        "tone": "Professional and precise",
+        "voice": "Authoritative but accessible",
+        "sentence_complexity": "Simple to medium, avoiding ambiguity",
+        "vocabulary_level": "Technical but defined on first use",
+        "formatting_style": "Headers, numbered lists, code blocks",
+        "opening_style": "Problem statement or goal",
+        "closing_style": "Summary or next steps"
+    },
+    "avoid": [
+        "Flowery language",
+        "Ambiguous pronouns",
+        "Undefined jargon",
+        "Passive voice (mostly)"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "academic",
+    "description": "Scholarly/research audience",
+    "tone_adjustment": "Objective, measured, evidence-based",
+    "vocabulary_rules": [
+        "Use discipline-specific terminology",
+        "Hedging language ('suggests', 'indicates')",
+        "Passive voice acceptable",
+        "Citation-aware phrasing"
+    ],
+    "structure_preference": "Long-form paragraphs, thesis-evidence-conclusion",
+    "avoid": [
+        "First-person singular (use 'we')",
+        "Hyperbole",
+        "Emotional appeals"
+    ]
+}

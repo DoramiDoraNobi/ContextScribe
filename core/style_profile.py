@@ -1,7 +1,12 @@
 from pydantic import BaseModel, Field
-from typing import List
+from typing import List, Optional
+import json
+import os
+
+STORAGE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "storage")
 
 class StyleProfile(BaseModel):
+    name: Optional[str] = Field(None, description="Name identifier for the profile")
     tone: str = Field(..., description="The emotional quality of the writing (e.g., 'formal', 'casual', 'sarcastic')")
     voice: str = Field(..., description="The perspective and personality of the narrator (e.g., 'authoritative expert', 'friendly peer')")
     sentence_complexity: str = Field(..., description="Complexity of sentence structures (e.g., 'simple and direct', 'complex and layered')")
@@ -24,3 +29,34 @@ class StyleProfile(BaseModel):
         - Unique Patterns: {', '.join(self.unique_patterns)}
         - Summary: {self.summary}
         """
+
+    def save(self, name: Optional[str] = None) -> str:
+        """Save the profile to storage. Returns the file path."""
+        if name:
+            self.name = name
+        if not self.name:
+            raise ValueError("Profile name is required for saving.")
+        
+        os.makedirs(STORAGE_DIR, exist_ok=True)
+        file_path = os.path.join(STORAGE_DIR, f"{self.name}.json")
+        with open(file_path, "w", encoding="utf-8") as f:
+            json.dump(self.model_dump(), f, indent=2, ensure_ascii=False)
+        return file_path
+
+    @classmethod
+    def load(cls, name: str) -> "StyleProfile":
+        """Load a profile from storage by name."""
+        file_path = os.path.join(STORAGE_DIR, f"{name}.json")
+        if not os.path.exists(file_path):
+            raise FileNotFoundError(f"Profile '{name}' not found in storage.")
+        with open(file_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return cls(**data)
+
+    @classmethod
+    def list_saved(cls) -> List[str]:
+        """List all saved profile names."""
+        if not os.path.exists(STORAGE_DIR):
+            return []
+        return [f.replace(".json", "") for f in os.listdir(STORAGE_DIR) if f.endswith(".json")]
+
